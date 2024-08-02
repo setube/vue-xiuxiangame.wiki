@@ -1,27 +1,27 @@
-# Docker
+## Docker
 
-Docker Build:
+#Docker Build:
 ```
 docker build -t setube/vue-xiuxiangame -f Dockerfile .
 ```
 
-Docker Run:
+#Docker Run:
 ```
 docker run -p 8080:8080 setube/vue-xiuxiangame
 ```
 
-Docker Image Pull (From TencentCloud)
+#Docker Image Pull (From TencentCloud)
 ```
 docker pull ccr.ccs.tencentyun.com/wuchen/vue-xiuxiangame:0.6.9
 ```
 
-RUN:
+#RUN:
 
 ```
 docker run -p 8080:8080 ccr.ccs.tencentyun.com/wuchen/vue-xiuxiangame:0.6.9
 ```
 
-Docker Compose (Example)
+#Docker Compose (Example)
 ```docker-compose.yaml
 version: '3.9'
 services:
