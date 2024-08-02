@@ -36,5 +36,3 @@ services:
 ```
 
 **Tip: When using NGINX as a reverse proxy, please note that the request address is `localhost` or `127.0.0.1`**
-
----
