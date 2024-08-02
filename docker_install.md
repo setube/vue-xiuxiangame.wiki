@@ -1,5 +1,3 @@
-Docker
-
 # Docker Build:
 ```
 docker build -t setube/vue-xiuxiangame -f Dockerfile .
