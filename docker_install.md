@@ -24,7 +24,7 @@ docker run -p 8080:8080 ccr.ccs.tencentyun.com/wuchen/vue-xiuxiangame
 version: '3.9'
 services:
     vue-xiuxiangame:
-        image: vue-xiuxiangame:0.6.9
+        image: vue-xiuxiangame
         # You can also change it to ccr.ccs.tencentyun.com/wuchen/vue-xiuxiangame
         ports:
             - '8080:8080'
