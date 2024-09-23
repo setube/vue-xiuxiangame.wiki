@@ -1,7 +1,8 @@
 # 安装依赖
 
 `` 
-npm install ``
+npm install 
+``
 
 # 编译项目
 
