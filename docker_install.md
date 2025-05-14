@@ -1,31 +1,25 @@
-# Docker Build:
+# 构建镜像
 ```
-docker build -t setube/vue-xiuxiangame -f Dockerfile .
-```
-
-# Docker Run:
-```
-docker run -p 8080:8080 setube/vue-xiuxiangame
+docker build -t ghcr.io/setube/vue-xiuxiangame:latest .
 ```
 
-# Docker Image Pull (From TencentCloud)
+# 拉取镜像
 ```
-docker pull setube/vue-xiuxiangame
-```
-
-# RUN:
-
-```
-docker run -p 8080:8080 setube/vue-xiuxiangame
+docker pull ghcr.io/setube/vue-xiuxiangame:latest
 ```
 
-# Docker Compose (Example)
-```docker-compose.yaml
+# 运行容器
+
+```
+docker run -d -p 8080:8080 --name vue-xiuxiangame ghcr.io/setube/vue-xiuxiangame:latest
+```
+
+# Docker Compose 示例配置：
+```yaml
 version: '3.9'
 services:
     vue-xiuxiangame:
-        image: vue-xiuxiangame
-        # You can also change it to setube/vue-xiuxiangame
+        image: ghcr.io/setube/vue-xiuxiangame:latest
         ports:
             - '8080:8080'
         container_name: xiuxian
@@ -33,4 +27,4 @@ services:
         stdin_open: true
 ```
 
-**Tip: When using NGINX as a reverse proxy, please note that the request address is `localhost` or `127.0.0.1`**
+**提示：使用 NGINX 作为反向代理时，请注意请求地址为 `localhost` 或 `127.0.0.1`**
