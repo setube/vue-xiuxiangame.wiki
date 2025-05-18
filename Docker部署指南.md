@@ -1,3 +1,5 @@
+# 镜像信息
+[https://github.com/setube/vue-xiuxiangame/pkgs/container/vue-xiuxiangame](https://github.com/setube/vue-xiuxiangame/pkgs/container/vue-xiuxiangame)
 # 构建镜像
 ```
 docker build -t ghcr.io/setube/vue-xiuxiangame:latest .
